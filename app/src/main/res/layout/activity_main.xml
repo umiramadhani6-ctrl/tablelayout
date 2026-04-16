@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#6D4C41"
+    android:stretchColumns="1,2">
+
+    <!-- Judul -->
+    <TableRow>
+        <TextView
+            android:layout_span="3"
+            android:text="Sweet Bakery"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFF8E1"
+            android:gravity="center"
+            android:padding="12dp"/>
+    </TableRow>
+
+    <!-- ITEM 1 -->
+    <TableRow android:background="#D7CCC8">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/sourdough"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Sourdough"
+            android:textSize="16sp"
+            android:gravity="center_vertical"
+            android:padding="10dp"/>
+
+        <TextView
+            android:text="Rp 60.000"
+            android:textStyle="bold"
+            android:gravity="center_vertical|end"
+            android:padding="10dp"/>
+    </TableRow>
+
+    <!-- ITEM 2 -->
+    <TableRow android:background="#EFEBE9">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/croissant"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Croissant"
+            android:padding="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Rp 22.000"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="10dp"/>
+    </TableRow>
+
+    <!-- ITEM 3 -->
+    <TableRow android:background="#D7CCC8">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/donat"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Donat"
+            android:padding="10dp"/>
+
+        <TextView
+            android:text="Rp 8.000"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="10dp"/>
+    </TableRow>
+
+    <!-- ITEM 4 -->
+    <TableRow android:background="#EFEBE9">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/miffin"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Muffin"
+            android:padding="10dp"/>
+
+        <TextView
+            android:text="Rp 15.000"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="10dp"/>
+    </TableRow>
+
+    <!-- ITEM 5 -->
+    <TableRow android:background="#D7CCC8">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/cake"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Cake"
+            android:padding="10dp"/>
+
+        <TextView
+            android:text="Rp 80.000"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="10dp"/>
+    </TableRow>
+
+    <!-- ITEM 6 -->
+    <TableRow android:background="#EFEBE9">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/waffle"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Waffle"
+            android:padding="10dp"/>
+
+        <TextView
+            android:text="Rp 20.000"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="10dp"/>
+    </TableRow>
+    <!-- ITEM 7 -->
+    <TableRow android:background="#D7CCC8">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/rotibakar"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:text="Roti Bakar"
+            android:padding="10dp"/>
+
+        <TextView
+            android:text="Rp 15.000"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="10dp"/>
+    </TableRow>
+
+</TableLayout>
+
